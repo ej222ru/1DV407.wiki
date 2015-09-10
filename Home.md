@@ -1,16 +1,6 @@
 Welcome to the 1DV407 wiki!
-* [Postmortem - slutrapport](Slutrapport)
-* [Projektvision](Projektvision)
+![WS1 - Domain model](https://github.com/ej222ru/1DV407/master/1DV407_WS.pdf)
 
-## Kravspecifikation (Project Backlog)
-* [Kravspecifikation](Kravspecifikation)
-* [Backlog](Backlog)
-
-## Iterationsplaner (Sprint Backlogs)
-* [Iteration 0](Iterationsplan 0)
-* [Iteration 1](Iterationsplan 1)
-* [Iteration 2](Iterationsplan 2)
-* [Iteration 3](Iterationsplan 3)
 
 
 
