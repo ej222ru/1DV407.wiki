@@ -1,5 +1,6 @@
 Welcome to the 1DV407 wiki!
-## Iterationsplaner 
+## Workshops
 * [WS1 - Domain model](Workshop 1)
 
 
+## Peer review
