@@ -21,8 +21,7 @@ and view a calendar. But it does not contain any functionallity to handle Events
 ( Requirements for grade 2, Requirement: 10, 11, 12 (“Workshop 1 Domain
 Modeling”) on
 the coursepress)
-https://coursepress.lnu.se/kurs/objektorienteradanalysochdesignmeduml/
-workshops2/workshop1domainmodeling/
+https://coursepress.lnu.se/kurs/objektorienteradanalysochdesignmeduml/workshops2/workshop1domainmodeling/
 
 Why are all the classes named with bold text and not the Calendar ? Any specific reason? If
 so, it need to be specified to avoid confusion.
