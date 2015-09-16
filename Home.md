@@ -6,7 +6,7 @@ Welcome to the 1DV407 wiki!
 
 
 * [My Peer Review of Brant, Gudjonsson and Pappaterra] (https://github.com/ej222ru/1DV407/wiki/Peer-review-of-WS1-1DV607-by-Brant,-Gudjonsson-and-Pappaterra) 
-*[Domain model, Brant et al](https://www.dropbox.com/s/xyh579ugjruodu8/Assignment%201.pdf?dl=0)
+* [Domain model, Brant et al](https://www.dropbox.com/s/xyh579ugjruodu8/Assignment%201.pdf?dl=0)
 
 * [My Peer Review of Vedin] (https://github.com/ej222ru/1DV407/wiki/Peer-review-of-WS1-1DV607-by-Vedin) 
 * [Domain Model, Vedin](https://github.com/dv222bk/1DV607_Portfolio/blob/master/Workshop%201%20Domain%20Model%20v1.png)
