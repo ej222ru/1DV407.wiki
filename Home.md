@@ -1,7 +1,7 @@
 Welcome to the 1DV407 wiki!
 ## Workshops
 * [WS1 - Domain model](Workshop 1)
-* [Peer review 1](Peer review on my WS1 by Lundberg) 
+* [Peer review 1](Peer review on my WS1 by Lundberg)
 * [Peer review 2]() 
 
 
