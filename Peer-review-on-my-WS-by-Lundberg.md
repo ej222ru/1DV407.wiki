@@ -26,5 +26,4 @@ https://coursepress.lnu.se/kurs/objektorienteradanalysochdesignmeduml/workshops2
 Why are all the classes named with bold text and not the Calendar ? Any specific reason? If
 so, it need to be specified to avoid confusion.
 Sources can be found in the book:
-https://aanimesh.files.wordpress.com/2013/09/applyingumlandpatterns3rd.
-pdf
+https://aanimesh.files.wordpress.com/2013/09/applyingumlandpatterns3rd.pdf
