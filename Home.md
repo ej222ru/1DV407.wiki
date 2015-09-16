@@ -2,6 +2,6 @@ Welcome to the 1DV407 wiki!
 ## Workshops
 * [WS1 - Domain model](Workshop 1)
 
-* [My Peer Review of Brant, Gudjonsson and Pappaterra] (https://github.com/ej222ru/1DV407/blob/master/Peer%20review%20of%20WS1%201DV607%20by%20Brant.docx) 
+* [My Peer Review of Brant, Gudjonsson and Pappaterra] (https://github.com/ej222ru/1DV407/wiki/Peer-review-of-WS1-1DV607-by-Brant,-Gudjonsson-and-Pappaterra) 
 
 ## Peer review
