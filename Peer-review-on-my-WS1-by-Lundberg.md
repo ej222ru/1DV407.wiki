@@ -27,4 +27,4 @@ Why are all the classes named with bold text and not the Calendar ? Any specific
 so, it need to be specified to avoid confusion.
 
 Sources can be found in the book:
-https://aanimesh.files.wordpress.com/2013/09/applyingumlandpatterns3rd.pdf
+https://aanimesh.files.wordpress.com/2013/09/applying-uml-and-patterns-3rd.pdf
