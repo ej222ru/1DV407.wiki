@@ -5,4 +5,4 @@ I have done some changes to my model as a result of the peer reviews I received.
 *	Added some main attributes. I still don’t want too many and too specified at this stage.  I think I preferre to go more into details after having done some flow charts and exspecially when doing the software class design. 
 
 
- ![WS1 - Domain model](https://github.com/ej222ru/1DV407/blob/master/1DV407_WS1.PNG)
+ ![WS1 - Domain model](https://github.com/ej222ru/1DV407/blob/master/RevisedDomainModel.PNG)
